@@ -35,7 +35,7 @@ app.post("/ask", async (req, res) => {
     }
 
     const response = await openai.responses.create({
-      model: "gpt-6.2-astra",
+      model: "gpt-6-astra",
       input: [
         {
           role: "user",
